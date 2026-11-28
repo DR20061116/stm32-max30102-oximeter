@@ -13,3 +13,10 @@ RTE/
 *.uvguix.*
 EventRecorderStub.scvd
 JLinkSettings.ini
+
+JLinkLog.txt
+*~RF*.TMP
+*.uvgui.*
+*.uvgui_*
+*.suo
+*.vcxproj.user
