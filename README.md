@@ -1,4 +1,4 @@
-# STM32 MAX30102 心率血氧手环（OLED + 跌倒报警）
+# ❤️ STM32 MAX30102 心率血氧手环（OLED + 跌倒报警）
 
 **STM32 MAX30102 Heart-Rate & SpO2 Wristband with Fall Alarm**
 
