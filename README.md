@@ -64,7 +64,7 @@
 
 ## 编译与烧录
 
-1. Keil MDK 5 打开 `firmware/Project/RVMDK(uV4)/Project.uvprojx`（或对应工程文件）。
+1. Keil MDK 5 打开 `firmware/Project/RVMDK(uV4)/HelTec.uvprojx`。
 2. 选择 STM32F103C8，编译。
 3. ST-Link 烧录；也可直接使用 `firmware/prebuilt/firmware.hex`。
 4. 串口 115200 8N1 可查看心率/血氧/体温输出。
