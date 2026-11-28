@@ -1,5 +1,7 @@
 # STM32 MAX30102 心率血氧手环（OLED + 跌倒报警）
 
+**STM32 MAX30102 Heart-Rate & SpO2 Wristband with Fall Alarm**
+
 ![MCU](https://img.shields.io/badge/MCU-STM32F103-blue)
 ![Sensor](https://img.shields.io/badge/Sensor-MAX30102-red)
 ![Display](https://img.shields.io/badge/Display-OLED%200.96%22-green)
